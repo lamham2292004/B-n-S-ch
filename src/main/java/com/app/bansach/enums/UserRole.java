@@ -1,5 +1,5 @@
 package com.app.bansach.enums;
 
-public enum Quyen {
+public enum UserRole {
     ADMIN,CUSTOMER
 }

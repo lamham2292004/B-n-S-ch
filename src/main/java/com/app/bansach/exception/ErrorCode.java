@@ -3,7 +3,7 @@ package com.app.bansach.exception;
 import lombok.Getter;
 
 @Getter
-public Enum ErroCode {
+public enum ErrorCode {
     UNCATEGORIZED_EXCEPTION(9999, "Lỗi không xác định"),
     INVALID_KEY(1001, "Lỗi không xác định"),
 
@@ -24,15 +24,11 @@ public Enum ErroCode {
 
     // SanPham errors
     SAN_PHAM_NOT_FOUND(4001, "Không tìm thấy sản phẩm"),
-    INSUFFICIENT_STOCK(4002, "Không đủ số lượng trong kho"),
+    SAN_PHAM_EXISTED(4002,"Sản phẩm đã tồn tại"),
+    INSUFFICIENT_STOCK(4003, "Không đủ số lượng trong kho"),
 
     // User errors
     USER_NOT_FOUND(5001, "Không tìm thấy người dùng"),
-
-    // DonHang errors
-    DON_HANG_NOT_FOUND(6001, "Không tìm thấy đơn hàng"),
-    INVALID_ORDER_STATUS(6002, "Trạng thái đơn hàng không hợp lệ"),
-    EMPTY_CART(6003, "Giỏ hàng trống"),
 
     // File errors
     FILE_UPLOAD_ERROR(7001, "Lỗi khi upload file"),

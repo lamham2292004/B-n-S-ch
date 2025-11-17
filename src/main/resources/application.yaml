@@ -1,1 +1,29 @@
-spring.application.name=bansach
+server:
+  port: 8088
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/qlbansach"
+    username: root
+    password: abc123-
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+  jackson:
+    time-zone: Asia/Ho_Chi_Minh
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 200MB
+      max-request-size: 200MB
+# JWT Configuration
+app:
+  jwt:
+    secret: c84d2da6429e56812b27a723df817a6b0c215ac29df76df06a20f209bd348a33
+    expiration: 86400000 # 24 hours
+  file:
+    upload-dir: uploads/images
