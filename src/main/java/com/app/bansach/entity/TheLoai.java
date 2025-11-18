@@ -22,18 +22,18 @@ public class TheLoai {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
 
     @Column(name = "id_theloai")
-    Long idtheloai;
+    Long idTheLoai;
 
     @Column(name = "ten_theloai", nullable = false)
-    String tentheloai;
+    String tenTheLoai;
 
     @CreationTimestamp
     @Column(name = "create_at")
-    OffsetDateTime create_at;
+    OffsetDateTime createdAt;
 
     @UpdateTimestamp
     @Column(name = "update_at")
-    OffsetDateTime update_at;
+    OffsetDateTime updatedAt;
 
     @JsonIgnore
     @OneToMany(mappedBy = "theLoai", cascade = CascadeType.ALL,fetch = FetchType.LAZY)

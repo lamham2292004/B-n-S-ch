@@ -12,7 +12,7 @@ public interface SanPhamRepository extends JpaRepository<SanPham, Long> {
     @Query("SELECT sp FROM SanPham sp WHERE LOWER(sp.tenSp) LIKE LOWER(CONCAT('%', :keyword, '%'))")
     List<SanPham> searchByTenSp(@Param("keyword") String keyword);
 
-    List<SanPham> findByTheLoaiIdtheloai(Long idTheLoai);
+    List<SanPham> findByTheLoaiIdTheLoai(Long idTheLoai);
 
     Boolean existsByTenSp (String tenSp);
 }

@@ -10,7 +10,6 @@ import com.app.bansach.exception.ErrorCode;
 import com.app.bansach.mapper.SanPhamMapper;
 import com.app.bansach.repository.SanPhamRepository;
 import com.app.bansach.repository.TheLoaiRepository;
-import jakarta.validation.constraints.Null;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -65,7 +64,7 @@ public class SanPhamService {
     }
 
     public List<SanPhamResponse> getSanPhamBytheLoai(Long idTheLoai){
-        return sanPhamRepository.findByTheLoaiIdtheloai(idTheLoai)
+        return sanPhamRepository.findByTheLoaiIdTheLoai(idTheLoai)
                 .stream()
                 .map(sanPhamMapper::toSanPhamResponse)
                 .toList();

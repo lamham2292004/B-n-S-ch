@@ -24,7 +24,7 @@ public class TheLoaiService {
     final TheLoaiMapper theLoaiMapper;
 
     public TheLoaiResponse createTheLoai(TheLoaiCreateRequest request) {
-        if (theLoaiRepository.existsByTentheloai(request.getTenTheLoai())){
+        if (theLoaiRepository.existsByTenTheLoai(request.getTenTheLoai())){
             throw new AppException(ErrorCode.THE_LOAI_EXISTED);
         }
         TheLoai theLoai = theLoaiMapper.toTheLoai(request);

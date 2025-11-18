@@ -12,8 +12,8 @@ import org.mapstruct.MappingTarget;
 public interface SanPhamMapper {
     SanPham toSanPham(SanPhamCreateRequest request);
 
-    @Mapping(source = "theLoai.idtheloai", target = "idTheLoai")
-    @Mapping(source = "theLoai.tentheloai",target = "tenTheLoai")
+    @Mapping(source = "theLoai.idTheLoai", target = "idTheLoai")
+    @Mapping(source = "theLoai.tenTheLoai",target = "tenTheLoai")
     SanPhamResponse toSanPhamResponse(SanPham sanPham);
 
     void updateSanPham(@MappingTarget SanPham sanPham, SanPhamUpdateRequest request);

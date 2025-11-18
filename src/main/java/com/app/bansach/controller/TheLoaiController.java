@@ -45,7 +45,7 @@ public class TheLoaiController {
 
     @PutMapping("/{id}")
     public ApiResponse<TheLoaiResponse> updateTheLoai(
-            @PathVariable Long idTheLoai,
+            @PathVariable("id") Long idTheLoai,
             @Valid @RequestBody TheLoaiUpdateRequest request) {
         return ApiResponse.<TheLoaiResponse>builder()
                 .result(theLoaiService.updateTheLoai(request, idTheLoai))
