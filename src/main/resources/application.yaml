@@ -2,9 +2,9 @@ server:
   port: 8088
 spring:
   datasource:
-    url: "jdbc:mysql://localhost:3306/qlbansach"
+    url: "jdbc:mysql://localhost:3306/Book_store"
     username: root
-    password: abc123-
+    password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     hibernate:
